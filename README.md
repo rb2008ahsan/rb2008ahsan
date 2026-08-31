@@ -1,3 +1,21 @@
+# Hi there, I'm MOHAMMED AHSAN I 👋
+
+### 🚀 About Me
+- 🔭 **Currently Focusing On:** Low-level C programming, memory management, and system architecture.
+- 🎓 **Education:** Electronics & Hardware / Computer Engineering student.
+- ⚡ **Tech Stack:** C, Linux, Git/GitHub, GDB, Valgrind, Hardware Description Languages (HDL).
+- 🎯 **Goals:** Securing technical engineering and hardware/embedded software internships.
+
+---
+
+### 💻 Current Learning & Projects
+- 🛠️ **C Systems Practice:** Implementing data structures, pointer manipulation, and bitmasking algorithms.
+- 📊 **Hardware Logic:** Solving bit-level circuit design and logic gate challenges.
+
+---
+
+### 📫 Connect With Me
+- **Email:** rb.ahsan.008@gmail.com
 ## Hi there 👋
 
 <!--
